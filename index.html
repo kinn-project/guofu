@@ -20,6 +20,8 @@
 <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" d="M7 5.3Q7 3 9 4.3L20 11Q21 12 20 13L9 19.7Q7 21 7 18.7Z"/></symbol>
 <symbol id="scene" viewBox="0 0 24 24"><rect x="2.5" y="3" width="19" height="18" rx="4"/><circle cx="8.3" cy="8.7" r="1.65"/><path d="M3 17l4.3-3.8a1 1 0 0 1 1.4-.1l2.4 1.9 4.7-5.1q.9-1 1.8 0l3.4 4.1"/></symbol>
 <symbol id="focus" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/><circle cx="12" cy="12" r="4.6"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><path d="M12 3.2v17.6"/><path d="M8.6 15.9C4.8 15.2 2.4 13.7 2.4 12c0-2.6 4.3-4.6 9.6-4.6s9.6 2 9.6 4.6c0 2-2.6 3.7-6.3 4.3"/><path d="M13.2 13.8l2.3 2.5-2.6 2.1"/></symbol>
+<symbol id="bone" viewBox="0 0 24 24"><path d="M9.3 17.1l7.8-7.8"/><path d="M9.3 17.1a2.4 2.4 0 1 1-3 3 2.4 2.4 0 1 1-2.4-2.4 2.4 2.4 0 1 1 3-3 2.4 2.4 0 0 1 2.4 2.4z"/><path d="M17.1 9.3a2.4 2.4 0 0 1-2.4-2.4 2.4 2.4 0 1 1 3-3 2.4 2.4 0 1 1 2.4 2.4 2.4 2.4 0 1 1-3 3z"/></symbol>
 <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
 <symbol id="replay" viewBox="0 0 24 24"><path d="M3 5v5h5M3.7 10A8.5 8.5 0 1 1 5 17"/></symbol>
 <symbol id="star" viewBox="0 0 32 40"><path fill="currentColor" stroke="none" d="M14 2q2-4 4 0 1 14 12 16 4 2 0 4-11 2-12 16-2 4-4 0Q13 24 2 22q-4-2 0-4Q13 16 14 2"/></symbol>
@@ -40,6 +42,8 @@
   <aside aria-label="畫面設定">
     <button class="lens" id="focusBtn" aria-pressed="false"><svg><use href="#focus"/></svg><span>特寫</span></button>
     <button class="lens" id="bg"><svg><use href="#scene"/></svg><span>背景</span></button>
+    <button class="lens" id="spinBtn" aria-pressed="false"><svg><use href="#orbit"/></svg><span>360°</span></button>
+    <button class="lens" id="boneBtn" aria-pressed="false"><svg><use href="#bone"/></svg><span>骨架</span></button>
   </aside>
 </div>
 <section class="dock" aria-label="選擇表演">
@@ -61,6 +65,7 @@
     <div><strong>點頭部</strong>看果福害羞地低頭</div><div><strong>點身體</strong>讓她輕輕跳起</div>
     <div><strong>左右滑</strong>奔跑，來回摸摸會翻滾</div><div><strong>上下滑</strong>往上抬爪，往下趴好</div>
     <div><strong>長按</strong>切換表情與動作選單</div><div><strong>特寫</strong>近看眼神、睫毛和耳朵</div>
+    <div><strong>360°</strong>果福會慢慢轉圈，拖曳可轉到任何角度</div><div><strong>骨架</strong>透視全身關節如何帶動每個動作</div>
     <p>電腦可按空白鍵暫停或繼續，按左右方向鍵切換表演。</p>
   </div>
 </dialog>
