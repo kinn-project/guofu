@@ -1,0 +1,33 @@
+Guofu Showcase License
+
+Copyright (c) 2026 KINN Studio. All rights reserved.
+
+This repository and its live demo are public so that people can view Guofu
+(果福), the KINN mascot. They are not open source.
+
+1. What you may do. You may view the materials in a web browser and share
+   links to this repository and its live demo. GitHub's Terms of Service also
+   let GitHub users view and fork public repositories on GitHub; that grants
+   no rights beyond what those terms require.
+
+2. What you may not do. Except as stated in section 1, or with written
+   permission from KINN Studio, you may not copy, extract, modify, publish,
+   distribute, sublicense, sell or otherwise use the 3D model, animations,
+   textures, images, recordings or code in this repository, in whole or in
+   part. This includes using them to create derivative characters or to train
+   machine-learning models.
+
+3. Brand assets. The KINN and Guofu (果福) names, the Guofu character and its
+   likeness are brand assets of KINN Studio. This license grants no right to
+   use them.
+
+4. Third-party components. These files are licensed under their own terms,
+   which govern them:
+   - three.js, bundled in pet.min.js: MIT License, see licenses/three.js.txt
+   - Russo One font (russo.ttf): SIL Open Font License 1.1, see
+     licenses/RussoOne.txt
+
+5. No warranty. THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL KINN STUDIO BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE MATERIALS OR THEIR USE.

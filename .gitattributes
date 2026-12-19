@@ -1,0 +1,4 @@
+*.glb binary
+*.webp binary
+*.mp4 binary
+pet.min.js -diff

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#83c4fc">
+<meta name="robots" content="noindex,nofollow">
+<title>KINN · 果福的表情與動作</title>
+<link rel="icon" href="thumbs/Shy.png">
+<link rel="stylesheet" href="style.css">
+<script src="pet.min.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="paw" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><ellipse cx="11" cy="6" rx="3.4" ry="4.8" transform="rotate(-15 11 6)"/><ellipse cx="21" cy="6" rx="3.4" ry="4.8" transform="rotate(15 21 6)"/><ellipse cx="4.5" cy="14" rx="3.2" ry="4.3" transform="rotate(-25 4.5 14)"/><ellipse cx="27.5" cy="14" rx="3.2" ry="4.3" transform="rotate(25 27.5 14)"/><path d="M6 21C9 18 10 13 16 13S23 18 26 21C31 28 23 31 19 29Q16 28 13 29C9 31 1 28 6 21Z"/></g></symbol>
+<symbol id="smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M8.5 14a4.2 4.2 0 0 0 7 0M9 9v.7m6-.7v.7"/></symbol>
+<symbol id="movie" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="M16 10l5.5-3.5v11L16 14z"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><path d="M7.8 8a4.2 4 0 1 1 6.4 3.4c-1.6 1-2.2 1.8-2.2 3.1M12 18.5v.2" stroke-width="2.7"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke-width="4.2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" d="M7 5.3Q7 3 9 4.3L20 11Q21 12 20 13L9 19.7Q7 21 7 18.7Z"/></symbol>
+<symbol id="scene" viewBox="0 0 24 24"><rect x="2.5" y="3" width="19" height="18" rx="4"/><circle cx="8.3" cy="8.7" r="1.65"/><path d="M3 17l4.3-3.8a1 1 0 0 1 1.4-.1l2.4 1.9 4.7-5.1q.9-1 1.8 0l3.4 4.1"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/><circle cx="12" cy="12" r="4.6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
+<symbol id="replay" viewBox="0 0 24 24"><path d="M3 5v5h5M3.7 10A8.5 8.5 0 1 1 5 17"/></symbol>
+<symbol id="star" viewBox="0 0 32 40"><path fill="currentColor" stroke="none" d="M14 2q2-4 4 0 1 14 12 16 4 2 0 4-11 2-12 16-2 4-4 0Q13 24 2 22q-4-2 0-4Q13 16 14 2"/></symbol>
+</defs></svg>
+<main>
+<header>
+  <div class="brand"><svg><use href="#paw"/></svg>KINN</div>
+  <div class="who"><h1>果福</h1><span>義大利小靈緹</span></div>
+  <div class="tools"><button class="round" aria-label="互動說明" id="how"><svg><use href="#help"/></svg></button></div>
+</header>
+<div class="stage">
+  <div class="scene">
+    <svg class="glint a"><use href="#star"/></svg><svg class="glint b"><use href="#star"/></svg><svg class="glint c"><use href="#star"/></svg>
+    <img id="still" src="first.png" alt="" fetchpriority="high">
+    <canvas aria-label="果福 3D 互動區，點頭部害羞，點身體跳躍" tabindex="0"></canvas>
+    <div id="loading" role="status">載入果福中…</div>
+  </div>
+  <aside aria-label="畫面設定">
+    <button class="lens" id="focusBtn" aria-pressed="false"><svg><use href="#focus"/></svg><span>特寫</span></button>
+    <button class="lens" id="bg"><svg><use href="#scene"/></svg><span>背景</span></button>
+  </aside>
+</div>
+<section class="dock" aria-label="選擇表演">
+  <div class="bar">
+    <div class="tabs"><button class="tab" data-mode="0" aria-pressed="true"><svg><use href="#smile"/></svg>表情</button>
+      <button class="tab" data-mode="1" aria-pressed="false"><svg><use href="#paw"/></svg>動作</button></div>
+    <div class="transport">
+      <button class="round" id="reset" aria-label="重新播放" title="重新播放"><svg><use href="#replay"/></svg></button>
+      <button class="round" id="pauseBtn" aria-label="暫停" title="暫停"><svg><use href="#pause"/></svg></button>
+      <button class="pill" id="tour" aria-pressed="false"><svg><use href="#play"/></svg><span>連播</span></button>
+    </div>
+  </div>
+  <div id="grid"></div>
+</section>
+</main>
+<dialog id="modal">
+  <div class="top"><h2 id="heading">互動說明</h2><button class="round" aria-label="關閉" id="dismiss"><svg><use href="#close"/></svg></button></div>
+  <div id="guide">
+    <div><strong>點頭部</strong>看果福害羞地低頭</div><div><strong>點身體</strong>讓她輕輕跳起</div>
+    <div><strong>左右滑</strong>奔跑，來回摸摸會翻滾</div><div><strong>上下滑</strong>往上抬爪，往下趴好</div>
+    <div><strong>長按</strong>切換表情與動作選單</div><div><strong>特寫</strong>近看眼神、睫毛和耳朵</div>
+    <p>電腦可按空白鍵暫停或繼續，按左右方向鍵切換表演。</p>
+  </div>
+</dialog>
+<noscript>請啟用 JavaScript 以體驗果福 3D 互動預覽。</noscript>
+</body></html>
